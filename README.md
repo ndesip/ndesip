@@ -1,6 +1,6 @@
 # ndesip 👋
 
-Building on Base and BSC. AI cat videos, agent experiments, and onchain launches.
+Building on Base and BSC. Agent experiments and onchain launches.
 
 - X: [@ndesipp](https://x.com/ndesipp)
 - YouTube: [@ndesip](https://youtube.com/@ndesip)
@@ -9,6 +9,5 @@ Building on Base and BSC. AI cat videos, agent experiments, and onchain launches
 
 ## What I'm working on
 
-- 🎬 Viral AI cat videos — Kiki, Cilok, and friends
 - 🤖 AI agents onchain
 - 🪙 Token launches on Base
